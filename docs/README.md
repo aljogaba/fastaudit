@@ -22,3 +22,5 @@ Este directorio reúne la documentación funcional, técnica y de trazabilidad d
 FASTAudit fue desarrollado por **Alberto Jorge Galindo-Barboza**.
 
 © 2026 Alberto Jorge Galindo-Barboza. Todos los derechos reservados.
+
+La revisión de preparación para registro y sus comprobaciones pendientes se mantiene en [trazabilidad-registro.md](trazabilidad-registro.md), sección 15. No duplicar el expediente ni considerar las pruebas históricas una ejecución nueva.

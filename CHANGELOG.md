@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03 — Revisión documental PA-04
+- Expediente e índice revisados; se documenta base Git, cobertura, evidencia histórica de pruebas y comprobaciones pendientes. Sin cambio funcional, de licencia o versión.
+
 ## 2026-12-03 — Adecuación documental de derechos
 
 - LICENSE armonizado con Epi 2×2; uso gratuito de la aplicación con cita y código propietario; cita corregida a v0.2.0-dev, consistente con CITATION.cff.

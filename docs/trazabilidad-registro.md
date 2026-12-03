@@ -189,6 +189,23 @@ El titular autoriza aprovechar aportaciones propias entre sus herramientas, sin 
 - `2026-11-03`: creación del expediente interno de trazabilidad y preparación de versiones.
 - `2026-12-03`: incorporación de ruta INDAUTOR/DOI, armonización de derechos y regla de reutilización de código propio.
 
+- `2026-12-03`: revisión documental PA-04 y delimitación de comprobaciones previas al registro.
+
+## 15. Revisión documental PA-04 — 2026-12-03
+
+Base de revisión: commit `1df00de83e30b6651077946f9289b1827edea0ed` de main, línea funcional `v0.2.0-dev`. La guía, arquitectura, validación, índice, README, LICENSE, CITATION.cff, CHANGELOG y paquete Node están presentes. Los documentos describen la misma aplicación y versión; no se cambia la licencia ni el código. Conservar la atribución declarada a Alberto Jorge Galindo-Barboza, el origen propio y la independencia de otros desarrollos; no atribuir propiedad sobre FASTA de usuarios, métodos generales ni aportaciones ajenas. Las fuentes privadas, datos y comprobantes se custodian fuera del repositorio.
+
+| Control | Resultado de esta revisión |
+|---|---|
+| Manual y arquitectura | Presentes; cobertura de entrada, normalización, identidad, comparación, exportación, privacidad y límites. |
+| Versión y cita | README, CITATION.cff, LICENSE y package.json identifican 0.2.0-dev; no es versión estable. |
+| Privacidad | Inspección estática de index.html, js/app.js y js/fastaudit-core.js: lectura/procesamiento local y descarga de resultados según código y documentación; no constituye prueba dinámica de navegador, red, almacenamiento ni seguridad. |
+| Pruebas | Se conserva la evidencia histórica 10/10 del 2026-11-03 en validation.md; no se ejecutaron pruebas nuevas en esta revisión documental. |
+| Recuperación | GitHub y copia local declarados; copia externa independiente de repositorios pendiente. |
+| Registro | Sin trámite INDAUTOR, DOI, tag estable ni paquete congelado acreditados. |
+
+Antes de una versión candidata: ejecutar pruebas del núcleo y recorrido manual en navegador, verificar que no se transmiten secuencias ni se persisten entradas, revisar exportación HTML/CSV y fixtures legítimos, comprobar copia recuperable, verificar derechos y metadatos de la versión exacta. Registrar resultados en validation.md y completar la sección 11 sólo al congelar. No crear un segundo expediente ni duplicar el manual. La revisión de documentación se considera concluida en este alcance, no la validación de software o registro.
+
 ---
 
 **Autor:** Alberto Jorge Galindo-Barboza  
