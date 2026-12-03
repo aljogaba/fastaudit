@@ -440,7 +440,7 @@ body{font-family:Arial,sans-serif;color:#18302b;margin:0;background:#edf3f0}.wra
 </div>
 <div class="section table"><h2>Resultados por registro</h2><table><thead><tr><th>#</th><th>ID canónico</th><th>Encabezado</th><th>Campos</th><th>Longitud</th><th>Longitud esperada</th><th>ID ocurrencias</th><th>Conflicto ID/sec.</th><th>Encab. ocurrencias</th><th>Alfabeto</th><th>No-IUPAC</th><th>Símbolos no-IUPAC</th><th>Ambigüedades</th><th>Símbolos ambiguos</th><th>ATG</th><th>Codón terminal</th><th>Stop terminal</th><th>Stops internos</th><th>Posiciones AA</th><th>SHA-256</th><th>Haplotipo</th><th>Tamaño grupo</th></tr></thead><tbody>${tableRows}</tbody></table></div>
 ${comparisonSection}
-<p class="foot">Cita sugerida: Galindo-Barboza, A. J. (2026). <em>FASTAudit: Auditor de calidad e integridad de secuencias FASTA</em> (v0.2.0-dev). Laboratorio de Sistemas Porcícolas. © 2026 Alberto Jorge Galindo-Barboza. Todos los derechos reservados.</p>
+<p class="foot">Cita sugerida: Galindo-Barboza, A. J. (2026). <em>FASTAudit: Auditor de calidad e integridad de secuencias FASTA</em> (v0.2.0-dev). Laboratorio de Sistemas Porcícolas. © 2026 Alberto Jorge Galindo-Barboza. Derechos reservados sobre aportaciones originales. Uso gratuito de la aplicación con cita; código propietario. Se respetan los derechos de terceros. Licencia: https://github.com/aljogaba/fastaudit/blob/main/LICENSE.</p>
 </div></body></html>`;
   }
 

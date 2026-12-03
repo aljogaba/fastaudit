@@ -210,3 +210,5 @@ Antes de una versión candidata: ejecutar pruebas del núcleo y recorrido manual
 
 **Autor:** Alberto Jorge Galindo-Barboza  
 **Copyright:** © 2026 Alberto Jorge Galindo-Barboza. Todos los derechos reservados.
+
+2026-12-03: revisión de avisos de uso público en la interfaz y reportes existentes; textos alineados con LICENSE, sin modificar algoritmos. Comprobación de despliegue y recorrido en navegador pendiente.

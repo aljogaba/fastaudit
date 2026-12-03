@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03 — Coherencia de avisos públicos PA-04
+- Aviso visible de licencia y, cuando corresponde, reporte HTML alineados con LICENSE y cita. Sin cambios de cálculos ni versión funcional.
+
 ## 2026-12-03 — Revisión documental PA-04
 - Expediente e índice revisados; se documenta base Git, cobertura, evidencia histórica de pruebas y comprobaciones pendientes. Sin cambio funcional, de licencia o versión.
 
