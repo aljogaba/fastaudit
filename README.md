@@ -152,4 +152,8 @@ Consulte también `CITATION.cff`.
 
 © 2026 Alberto Jorge Galindo-Barboza. Todos los derechos reservados.
 
-El uso, distribución, modificación, reproducción o explotación de este software requiere autorización expresa del autor. Consulte `LICENSE`.
+La aplicación pública es de uso gratuito, con reconocimiento de la herramienta y su autor cuando se utilicen sus resultados en publicaciones, informes y materiales técnicos. El código fuente y las aportaciones originales permanecen propietarios; no se concede una licencia de código abierto. Los métodos generales, datos de usuarios y componentes de terceros conservan su régimen propio. Consultar [LICENSE](LICENSE) y [CITATION.cff](CITATION.cff).
+
+## Protección, registro y reutilización controlada
+
+La ruta de preparación para INDAUTOR y DOI se documenta en [el expediente de trazabilidad](docs/trazabilidad-registro.md). El titular puede reutilizar fragmentos de código de sus herramientas cuando disponga de derechos suficientes, con procedencia y versión documentadas, revisión de licencias y pruebas. Esto no crea dependencias de ejecución entre aplicaciones ni autoriza a terceros a reutilizar código propietario. No se ha solicitado registro ni asignado DOI.

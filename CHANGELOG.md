@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03 — Adecuación documental de derechos
+
+- LICENSE armonizado con Epi 2×2; uso gratuito de la aplicación con cita y código propietario; cita corregida a v0.2.0-dev, consistente con CITATION.cff.
+- README y expediente de trazabilidad: ruta INDAUTOR/DOI y reutilización controlada de aportaciones propias sin dependencia de ejecución.
+- Sin modificaciones de código, algoritmos, interfaz, datos, versión funcional ni trámites ejecutados.
+
 Todos los cambios relevantes de FASTAudit se documentarán en este archivo.
 
 ## [0.2.0-dev] - 2026-11-03

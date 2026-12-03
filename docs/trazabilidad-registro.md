@@ -174,9 +174,20 @@ Esta tabla debe completarse solo cuando exista una versión formalmente congelad
 |---|---|---|---|---|---|---|
 | Pendiente | — | — | — | — | — | FASTAudit continúa en fase `-dev`. |
 
-## 12. Control del documento
+## 12. Ruta de protección y citación científica
+
+- Preparar el expediente de registro de programa de cómputo ante INDAUTOR con la versión, autoría, titularidad, aportaciones, dependencias y documentación identificables. Verificar requisitos oficiales vigentes antes del trámite; no confundir este checklist interno con requisitos legales.
+- Tras congelar una versión y verificar derechos y condiciones del servicio de archivo, preparar un depósito citable con DOI (por ejemplo, mediante Zenodo), conservando el régimen propietario y permiso gratuito de uso de la aplicación. No depositar archivos FASTA privados, credenciales ni materiales ajenos sin permiso. DOI identifica la versión; no sustituye registro de derechos de autor. No se ha ejecutado ningún trámite ni depósito.
+- Mantener consistentes README, LICENSE, CITATION.cff, interfaz, manual y metadatos de cada versión. La cita de LICENSE queda alineada con v0.2.0-dev; no se declara versión estable.
+
+## 13. Reutilización de código propio
+
+El titular autoriza aprovechar aportaciones propias entre sus herramientas, sin imponer dependencia de ejecución. Registrar repositorio fuente, commit, fragmento/módulo, derechos/licencias, adaptación, destino y pruebas; mantener copias versionadas e independientes y no sincronizar automáticamente. No reutilizar información de usuarios, secretos, código de terceros o componentes cuyo permiso no cubra el nuevo uso. Si una mejora se incorpora a otro proyecto, documentarla y validarla allí. La regla no concede permisos adicionales a terceros ni modifica la independencia actual de FASTAudit frente al laboratorio de nomenclatura.
+
+## 14. Control del documento
 
 - `2026-11-03`: creación del expediente interno de trazabilidad y preparación de versiones.
+- `2026-12-03`: incorporación de ruta INDAUTOR/DOI, armonización de derechos y regla de reutilización de código propio.
 
 ---
 
