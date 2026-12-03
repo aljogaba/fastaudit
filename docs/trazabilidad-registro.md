@@ -214,3 +214,4 @@ Antes de una versión candidata: ejecutar pruebas del núcleo y recorrido manual
 2026-12-03: revisión de avisos de uso público en la interfaz y reportes existentes; textos alineados con LICENSE, sin modificar algoritmos. Comprobación de despliegue y recorrido en navegador pendiente.
 
 2026-12-03: licencia integrada en la aplicación; componente común tool-shell reutilizado del commit SIPRO-Porcino 9054cbe67131003644a907a15dd8a57d244a527e (misma autoría, reutilización propia autorizada), fuente única LICENSE, reporte enlazado a la aplicación. Sin cambios de condiciones, créditos o cálculos ni dependencia de ejecución entre repositorios. Verificar navegador, teclado, móvil, enlace de reporte y publicación.
+La referencia directa al repositorio en el pie público se reemplazó por el perfil profesional; los enlaces técnicos se conservan en la documentación del repositorio.
